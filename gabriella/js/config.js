@@ -31,7 +31,7 @@ window.CONVITE = {
 
   /* ------------------------------------------------ CAPA (estilo revista) */
   capa: {
-    foto: "assets/fotos/capa.jpg",            // foto vertical, de beca de preferência
+    foto: "assets/fotos/capa-gabriella-hd.jpg",            // foto vertical, de beca de preferência
     /* Parte da foto (o capelo) que fica NA FRENTE do título "A FORMANDA".
        Medidas em pixels da foto original. O recorte separa as áreas escuras
        (capelo preto) do fundo claro. Para desligar: recorte: null */
