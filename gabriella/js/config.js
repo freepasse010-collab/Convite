@@ -35,7 +35,7 @@ window.CONVITE = {
     /* Parte da foto (o capelo) que fica NA FRENTE do título "A FORMANDA".
        Medidas em pixels da foto original. O recorte separa as áreas escuras
        (capelo preto) do fundo claro. Para desligar: recorte: null */
-    recorte: { x: 140, y: 96, largura: 142, altura: 72, limiar: 55 },
+    recorte: { x: 415, y: 284, largura: 421, altura: 213, limiar: 55 },
     revista: "A Formanda",                     // título grande no topo
     edicao: "Turma",
     turmaRotulo: "Ano",
